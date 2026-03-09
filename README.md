@@ -92,6 +92,16 @@ Open `http://localhost:3000`
 | Variable | Default | Description |
 |----------|---------|-------------|
 | `PORT` | `3000` | Server port (Railway sets this automatically) |
+| `DIRECTOR_PASSWORD` | `regiment` | Password for the director panel login |
+
+### Setting the Director Password on Railway
+
+1. Open your Railway project → **Variables** tab
+2. Click **New Variable**
+3. Set `DIRECTOR_PASSWORD` to your chosen password
+4. Railway will automatically redeploy with the new password
+
+> ⚠️ The default password is `regiment`. Always set `DIRECTOR_PASSWORD` before going live at an event.
 
 ---
 
