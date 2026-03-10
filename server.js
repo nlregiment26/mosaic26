@@ -90,6 +90,7 @@ app.post('/api/photos', async (req, res) => {
     const base64Data = dataUrl.split(',')[1];
     const buffer = Buffer.from(base64Data, 'base64');
     const compressed = await sharp(buffer)
+      .rotate()  // auto-rotate based on EXIF orientation, then strip EXIF
       .resize({ width: 800, height: 1000, fit: 'inside', withoutEnlargement: true })
       .jpeg({ quality: 75 })
       .toBuffer();
